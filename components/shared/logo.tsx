@@ -8,15 +8,18 @@ export function Logo({ className }: { className?: string }) {
       href="/"
       aria-label={`${SITE_NAME} home`}
       className={cn(
-        "group inline-flex items-center gap-2.5",
+        "group inline-flex items-center gap-3",
         className
       )}
     >
-      <span className="flex h-8 w-8 items-center justify-center rounded-full border border-foreground/20 text-[11px] font-medium transition-all duration-300 group-hover:rotate-12 group-hover:border-foreground">
-        A
+      <span className="relative flex h-9 w-9 items-center justify-center">
+        <span className="absolute inset-0 rounded-full border border-foreground/15 transition-all duration-500 group-hover:scale-110 group-hover:border-foreground/40" />
+        <span className="text-[13px] font-medium tracking-wide transition-transform duration-500 group-hover:rotate-12">
+          A
+        </span>
       </span>
 
-      <span className="text-[18px] font-semibold uppercase tracking-[0.28em]">
+      <span className="text-[17px] font-semibold uppercase tracking-[0.32em] transition-opacity duration-300 group-hover:opacity-80">
         {SITE_NAME}
       </span>
     </Link>

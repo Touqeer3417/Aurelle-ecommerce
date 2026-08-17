@@ -15,25 +15,25 @@ export async function Header() {
 
   return (
     <>
-      <div className="bg-foreground px-4 py-2.5 text-center text-[9px] font-semibold uppercase tracking-[0.22em] text-background">
+      <div className="bg-foreground px-4 py-2.5 text-center text-[9px] font-semibold uppercase tracking-[0.28em] text-background">
         Complimentary shipping on orders over $100
       </div>
 
-      <header className="sticky top-0 z-50 border-b border-border/70 bg-background/90 backdrop-blur-xl">
+      <header className="sticky top-0 z-50 border-b border-border/60 bg-background/85 backdrop-blur-2xl supports-[backdrop-filter]:bg-background/70">
         <div className="luxury-container">
-          <div className="flex h-[76px] items-center justify-between gap-5">
+          <div className="flex h-[78px] items-center justify-between gap-6">
             <div className="flex items-center gap-4">
               <MobileNav categories={categories} />
               <Logo />
             </div>
 
             <nav
-              className="hidden items-center gap-7 lg:flex"
+              className="hidden items-center gap-8 lg:flex"
               aria-label="Main navigation"
             >
               <Link
                 href="/products"
-                className="text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors hover:text-muted-foreground"
+                className="text-[11px] font-semibold uppercase tracking-[0.18em] transition-colors hover:text-muted-foreground"
               >
                 Shop
               </Link>
@@ -42,20 +42,19 @@ export async function Header() {
                 <Link
                   key={category.id}
                   href={`/products?category=${category.slug}`}
-                  className="text-[11px] font-medium uppercase tracking-[0.13em] text-muted-foreground transition-colors hover:text-foreground"
+                  className="text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground transition-colors hover:text-foreground"
                 >
                   {category.name}
                 </Link>
               ))}
             </nav>
 
-            <div className="flex items-center gap-2 sm:gap-4">
+            <div className="flex items-center gap-1 sm:gap-3">
               <div className="hidden md:block">
                 <SearchBar />
               </div>
 
               <UserMenu user={user} />
-
               <CartBadge />
             </div>
           </div>

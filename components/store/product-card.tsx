@@ -43,12 +43,12 @@ export function ProductCard({
           )}
 
           {/* Top badges */}
-          <div className="absolute inset-x-0 top-0 flex items-start justify-between p-3">
+          <div className="absolute inset-x-0 top-0 flex items-start justify-between p-3.5">
             <div className="flex gap-1.5">
               {discount && (
                 <Badge
                   variant="secondary"
-                  className="rounded-none bg-white/90 px-2 py-1 text-[9px] font-semibold uppercase tracking-[0.12em] text-foreground backdrop-blur"
+                  className="rounded-none bg-white/95 px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.14em] text-foreground shadow-sm backdrop-blur-sm"
                 >
                   −{discount}%
                 </Badge>
@@ -57,7 +57,7 @@ export function ProductCard({
               {soldOut && (
                 <Badge
                   variant="secondary"
-                  className="rounded-none bg-foreground/90 px-2 py-1 text-[9px] font-semibold uppercase tracking-[0.12em] text-background"
+                  className="rounded-none bg-foreground/90 px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.14em] text-background"
                 >
                   Sold out
                 </Badge>
@@ -67,17 +67,16 @@ export function ProductCard({
             {/* Wishlist visual */}
             <span
               aria-hidden="true"
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-white/85 backdrop-blur transition-all duration-300 group-hover:bg-white"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-white/90 shadow-sm backdrop-blur-sm transition-all duration-300 group-hover:bg-white group-hover:scale-105"
             >
               <Heart className="h-4 w-4 stroke-[1.5] transition-transform duration-300 group-hover:scale-110" />
             </span>
           </div>
 
           {/* Hover CTA */}
-          <div className="absolute inset-x-3 bottom-3 translate-y-3 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
-            <div className="flex items-center justify-between bg-white/95 px-4 py-3 text-[10px] font-semibold uppercase tracking-[0.16em] backdrop-blur">
+          <div className="absolute inset-x-3.5 bottom-3.5 translate-y-4 opacity-0 transition-all duration-400 ease-out group-hover:translate-y-0 group-hover:opacity-100">
+            <div className="flex items-center justify-between bg-white/95 px-4 py-3.5 text-[10px] font-semibold uppercase tracking-[0.18em] shadow-lg backdrop-blur-sm">
               <span>View product</span>
-
               <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </div>
           </div>
@@ -85,11 +84,11 @@ export function ProductCard({
 
         {/* Product information */}
         <div className="mt-4 space-y-1.5">
-          <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
+          <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-muted-foreground">
             {product.categoryName}
           </p>
 
-          <h3 className="text-sm font-medium tracking-[-0.01em] transition-colors duration-200 group-hover:text-muted-foreground">
+          <h3 className="text-[15px] font-medium tracking-[-0.01em] transition-colors duration-200 group-hover:text-muted-foreground">
             {product.name}
           </h3>
 
