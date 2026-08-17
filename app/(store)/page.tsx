@@ -74,37 +74,35 @@ export default async function HomePage() {
 
   return (
     <div className="overflow-hidden">
-
       {/* HERO */}
-      <section className="relative min-h-[calc(100vh-76px)] overflow-hidden bg-[#17130f] text-white">
+      <section className="relative min-h-[calc(100vh-78px)] overflow-hidden bg-[#17130f] text-white">
         <Image
           src="https://picsum.photos/seed/aurelle-editorial-hero/2200/1400"
           alt="Aurelle editorial collection"
           fill
           priority
-          className="object-cover opacity-75"
+          className="object-cover opacity-70"
           sizes="100vw"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-black/65 via-black/30 to-black/10" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/10" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/35 to-black/10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/15" />
 
-        <div className="luxury-container relative flex min-h-[calc(100vh-76px)] items-end pb-16 pt-28 sm:pb-20 lg:pb-24">
+        <div className="luxury-container relative flex min-h-[calc(100vh-78px)] items-end pb-16 pt-28 sm:pb-20 lg:pb-24">
           <div className="max-w-3xl">
-
-            <div className="mb-6 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.35em] text-white/75">
+            <div className="mb-6 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.35em] text-white/70">
               <span className="h-px w-10 bg-white/50" />
               The new collection
             </div>
 
-            <h1 className="text-balance text-5xl font-medium leading-[0.94] tracking-[-0.055em] sm:text-6xl lg:text-8xl">
+            <h1 className="text-balance font-serif text-5xl font-medium leading-[0.94] tracking-[-0.04em] sm:text-6xl lg:text-8xl">
               Designed for
               <span className="block italic font-light">
                 the everyday extraordinary.
               </span>
             </h1>
 
-            <p className="mt-7 max-w-xl text-sm leading-7 text-white/75 sm:text-base">
+            <p className="mt-7 max-w-xl text-sm leading-7 text-white/70 sm:text-base">
               Refined essentials, considered materials and timeless silhouettes
               designed to live with you — not simply follow the season.
             </p>
@@ -113,7 +111,7 @@ export default async function HomePage() {
               <Button
                 asChild
                 size="lg"
-                className="h-12 rounded-none bg-white px-7 text-[10px] font-semibold uppercase tracking-[0.18em] text-foreground hover:bg-white/90"
+                className="h-12 rounded-none bg-white px-7 text-[10px] font-semibold uppercase tracking-[0.18em] text-foreground transition-all hover:bg-white/90"
               >
                 <Link href="/products">
                   Explore collection
@@ -125,19 +123,17 @@ export default async function HomePage() {
                 asChild
                 size="lg"
                 variant="outline"
-                className="h-12 rounded-none border-white/40 bg-white/5 px-7 text-[10px] font-semibold uppercase tracking-[0.18em] text-white backdrop-blur-sm hover:bg-white hover:text-foreground"
+                className="h-12 rounded-none border-white/40 bg-white/5 px-7 text-[10px] font-semibold uppercase tracking-[0.18em] text-white backdrop-blur-sm transition-all hover:bg-white hover:text-foreground"
               >
-                <Link href="/products?sort=popular">
-                  Best sellers
-                </Link>
+                <Link href="/products?sort=popular">Best sellers</Link>
               </Button>
             </div>
           </div>
         </div>
 
-        <div className="absolute bottom-8 right-8 hidden items-center gap-3 text-[9px] uppercase tracking-[0.28em] text-white/60 lg:flex">
+        <div className="absolute bottom-8 right-8 hidden items-center gap-3 text-[9px] uppercase tracking-[0.28em] text-white/50 lg:flex">
           <span>Scroll to discover</span>
-          <div className="h-px w-12 bg-white/40" />
+          <div className="h-px w-12 bg-white/30" />
         </div>
       </section>
 
@@ -148,9 +144,7 @@ export default async function HomePage() {
             <p className="section-eyebrow">Aurelle / 01</p>
             <h2 className="section-title max-w-xl">
               Less noise.
-              <span className="block italic font-light">
-                More character.
-              </span>
+              <span className="block italic font-light">More character.</span>
             </h2>
           </div>
 
@@ -161,10 +155,7 @@ export default async function HomePage() {
               comfort and understated design that works beyond a single season.
             </p>
 
-            <Link
-              href="/products"
-              className="luxury-link mt-7"
-            >
+            <Link href="/products" className="luxury-link mt-7">
               Discover Aurelle
               <ArrowUpRight className="h-4 w-4" />
             </Link>
@@ -184,10 +175,7 @@ export default async function HomePage() {
               </h2>
             </div>
 
-            <Link
-              href="/products"
-              className="luxury-link hidden sm:inline-flex"
-            >
+            <Link href="/products" className="luxury-link hidden sm:inline-flex">
               View all
               <ArrowRight className="h-4 w-4" />
             </Link>
@@ -212,7 +200,7 @@ export default async function HomePage() {
                   className="image-zoom object-cover"
                 />
 
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent transition-opacity duration-500 group-hover:from-black/80" />
 
                 <div className="absolute inset-x-0 bottom-0 p-5 text-white sm:p-6">
                   <div className="flex items-end justify-between gap-3">
@@ -246,10 +234,7 @@ export default async function HomePage() {
             </h2>
           </div>
 
-          <Link
-            href="/products"
-            className="luxury-link hidden sm:inline-flex"
-          >
+          <Link href="/products" className="luxury-link hidden sm:inline-flex">
             Shop all
             <ArrowRight className="h-4 w-4" />
           </Link>
@@ -275,17 +260,15 @@ export default async function HomePage() {
             The seasonal edit
           </p>
 
-          <h2 className="mx-auto max-w-3xl text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl lg:text-6xl">
+          <h2 className="mx-auto max-w-3xl font-serif text-4xl font-medium leading-tight tracking-[-0.03em] sm:text-5xl lg:text-6xl">
             Up to 30% off selected
-            <span className="block italic font-light">
-              knitwear.
-            </span>
+            <span className="block italic font-light">knitwear.</span>
           </h2>
 
           <Button
             asChild
             size="lg"
-            className="mt-9 h-12 rounded-none bg-background px-8 text-[10px] font-semibold uppercase tracking-[0.18em] text-foreground hover:bg-background/90"
+            className="mt-9 h-12 rounded-none bg-background px-8 text-[10px] font-semibold uppercase tracking-[0.18em] text-foreground transition-all hover:bg-background/90"
           >
             <Link href="/products?category=women">
               Shop the edit
@@ -314,19 +297,12 @@ export default async function HomePage() {
       )}
 
       {/* VALUE PROPS */}
-      <section className="border-y bg-[#e9e3d9]">
+      <section className="border-y border-border/40 bg-[#e9e3d9]">
         <div className="luxury-container grid gap-px py-px sm:grid-cols-2 lg:grid-cols-4">
           {VALUE_PROPS.map((prop) => (
-            <div
-              key={prop.title}
-              className="bg-[#e9e3d9] px-2 py-10 lg:px-6"
-            >
+            <div key={prop.title} className="bg-[#e9e3d9] px-2 py-10 lg:px-6">
               <prop.icon className="h-5 w-5 stroke-[1.4]" />
-
-              <h3 className="mt-5 text-sm font-semibold">
-                {prop.title}
-              </h3>
-
+              <h3 className="mt-5 text-sm font-semibold">{prop.title}</h3>
               <p className="mt-2 max-w-xs text-xs leading-6 text-muted-foreground">
                 {prop.text}
               </p>
@@ -339,12 +315,9 @@ export default async function HomePage() {
       <section className="luxury-container py-20 sm:py-28">
         <div className="mx-auto max-w-3xl text-center">
           <p className="section-eyebrow">The Aurelle experience</p>
-
           <h2 className="section-title">
             Words from
-            <span className="block italic font-light">
-              our community.
-            </span>
+            <span className="block italic font-light">our community.</span>
           </h2>
         </div>
 
@@ -367,11 +340,10 @@ export default async function HomePage() {
                 “{testimonial.quote}”
               </blockquote>
 
-              <figcaption className="mt-7 border-t pt-5">
+              <figcaption className="mt-7 border-t border-border/60 pt-5">
                 <p className="text-xs font-semibold uppercase tracking-[0.12em]">
                   {testimonial.name}
                 </p>
-
                 <p className="mt-1 text-[10px] uppercase tracking-[0.15em] text-muted-foreground">
                   {testimonial.detail}
                 </p>
@@ -386,7 +358,7 @@ export default async function HomePage() {
         <div className="luxury-container py-20 text-center sm:py-28">
           <p className="section-eyebrow">Stay in the know</p>
 
-          <h2 className="mx-auto max-w-2xl text-4xl font-medium tracking-[-0.04em] sm:text-5xl">
+          <h2 className="mx-auto max-w-2xl font-serif text-4xl font-medium tracking-[-0.03em] sm:text-5xl">
             Enter your email.
             <span className="block italic font-light">
               Leave the rest to us.
@@ -394,8 +366,8 @@ export default async function HomePage() {
           </h2>
 
           <p className="mx-auto mt-5 max-w-md text-sm leading-6 text-muted-foreground">
-            New arrivals, considered edits and private offers.
-            One thoughtful email a week.
+            New arrivals, considered edits and private offers. One thoughtful
+            email a week.
           </p>
 
           <div className="mx-auto mt-8 max-w-md">

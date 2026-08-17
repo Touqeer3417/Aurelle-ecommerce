@@ -25,7 +25,7 @@ export function NewsletterForm() {
   };
 
   return (
-    <form onSubmit={onSubmit} className="flex w-full max-w-sm gap-0">
+    <form onSubmit={onSubmit} className="flex w-full max-w-sm">
       <Input
         type="email"
         required
@@ -33,12 +33,12 @@ export function NewsletterForm() {
         onChange={(e) => setEmail(e.target.value)}
         placeholder="Your email address"
         aria-label="Email address"
-        className="h-12 rounded-none border-r-0 bg-white/80 text-sm focus-visible:ring-0 focus-visible:ring-offset-0"
+        className="h-12 rounded-none border-r-0 bg-white/70 text-sm focus-visible:ring-0 focus-visible:ring-offset-0"
       />
       <Button
         type="submit"
         disabled={pending}
-        className="h-12 shrink-0 rounded-none bg-foreground px-6 text-[10px] font-semibold uppercase tracking-[0.18em] text-background hover:bg-foreground/90"
+        className="h-12 shrink-0 rounded-none bg-foreground px-6 text-[10px] font-semibold uppercase tracking-[0.18em] text-background transition-colors hover:bg-foreground/90"
       >
         {pending ? "..." : "Join"}
       </Button>

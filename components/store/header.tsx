@@ -19,7 +19,7 @@ export async function Header() {
         Complimentary shipping on orders over $100
       </div>
 
-      <header className="sticky top-0 z-50 border-b border-border/60 bg-background/85 backdrop-blur-2xl supports-[backdrop-filter]:bg-background/70">
+      <header className="sticky top-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-2xl supports-[backdrop-filter]:bg-background/70">
         <div className="luxury-container">
           <div className="flex h-[78px] items-center justify-between gap-6">
             <div className="flex items-center gap-4">
@@ -33,7 +33,7 @@ export async function Header() {
             >
               <Link
                 href="/products"
-                className="text-[11px] font-semibold uppercase tracking-[0.18em] transition-colors hover:text-muted-foreground"
+                className="text-[11px] font-semibold uppercase tracking-[0.18em] transition-colors duration-300 hover:text-muted-foreground"
               >
                 Shop
               </Link>
@@ -42,7 +42,7 @@ export async function Header() {
                 <Link
                   key={category.id}
                   href={`/products?category=${category.slug}`}
-                  className="text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground transition-colors hover:text-foreground"
+                  className="text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground transition-colors duration-300 hover:text-foreground"
                 >
                   {category.name}
                 </Link>
@@ -53,7 +53,6 @@ export async function Header() {
               <div className="hidden md:block">
                 <SearchBar />
               </div>
-
               <UserMenu user={user} />
               <CartBadge />
             </div>
