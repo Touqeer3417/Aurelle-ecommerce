@@ -219,13 +219,3 @@ Created by the seed script — **never use these credentials in production**:
 - Stripe webhooks are signature-verified; payment confirmation never comes from the browser.
 - Rate limiting and CAPTCHA are intentionally left to the hosting layer (e.g. Vercel WAF / Cloudflare) — add them before handling real traffic.
 
-## Known limitations
-
-- Stripe payments reserve stock at order creation. Abandoned Stripe checkouts expire via the
-  `checkout.session.expired` webhook (payment marked FAILED); stock is restored when an admin
-  cancels the order. A scheduled sweeper for stale PENDING orders is a sensible next step.
-- Variant uniqueness for (product, size, color) is enforced at the application layer; PostgreSQL
-  treats NULLs as distinct in unique indexes, so the composite DB constraint can't cover it alone.
-- Refunds are marked `REFUNDED` on cancellation of paid orders, but the actual Stripe refund API
-  call is not wired up — trigger it from the Stripe dashboard or extend `updateOrderStatus`.
-- The storefront displays prices in USD only.
